@@ -11,7 +11,7 @@ from telegram.ext import (Application, CallbackQueryHandler, ChatMemberHandler,
                           CommandHandler, ContextTypes, MessageHandler, filters)
 
 # ====== PUT YOUR TOKEN HERE ======
-BOT_TOKEN = "8978753547:AAEZEDXnQhrhU82vLFO8YSYNRjnLvPKkAgY"
+BOT_TOKEN = "8982446764:AAFGc5agbLxXIiLQvlGiJIaVckepVVvWX4U"
 # ===============================
 
 COOLDOWN = 30  # seconds between replies to the same user
